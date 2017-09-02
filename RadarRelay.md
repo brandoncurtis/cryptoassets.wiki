@@ -78,15 +78,16 @@ This mirrors the tooltip on the [Øx OTC site][ox-otc]:
 
 ### Reversing Accidental Mainnet Transactions
 
-
-> The ETH-WETH wrap-unwrap button in RadarRelay has been disabled for Mainnet as of 2017-09-02, so it's not possible to make this mistake now!
-{:.warning}
+```text
+As of 2017-09-02 the ETH-WETH wrap-unwrap button in RadarRelay has been disabled for Mainnet
+so it's not possible to make this mistake now!
+```
 
 The RadarRelay beta is initially only available on the Kovan testnet.  If you try to use RadarRelay with Ethereum Mainnet, it will let you know that this is invalid.
 
 However, the interface _will_ allow you to wrap your Mainnet Ethereum tokens into Wrapped ETH (WETH) ([read more about WETH](https://weth.io)).  Unfortunately the RadarRelay interface won't show you your Mainnet WETH balance, but don't worry - your tokens aren't lost.
 
-If you inspect your address in etherscan.io, your ETH-WETH wrapping transactions interact with the WETH wrapping contract ([0x2956356cd2a2bf3202f771f50d3d14a367b48070][add-mainnet-weth] on Mainnet).  If you're using MetaMask, try adding `0x2956356cd2a2bf3202f771f50d3d14a367b48070` with the "add token" button; click on the "Sent" tab, then switch back to "Tokens" and see if your WETH appears.
+If you inspect your address in etherscan.io, your ETH-WETH wrapping transactions interact with the WETH wrapping contract ([`0x2956356cd2a2bf3202f771f50d3d14a367b48070`][add-mainnet-weth] on Mainnet).  If you're using MetaMask, try adding `0x2956356cd2a2bf3202f771f50d3d14a367b48070` with the "add token" button; click on the "Sent" tab, then switch back to "Tokens" and see if your WETH appears.
 
 Even though RadarRelay will not display your Mainnet WETH tokens, you can use the RadarRelay interface to unwrap your WETH back into ETH.  In RadarRelay, go to your wallet, under your tokens click 'Unwrap', and type in the amount of WETH you are holding that you'd like to recover back to ETH.  Approve the transaction in your wallet app, and you should get your ETH back shortly!
 
