@@ -13,11 +13,26 @@ The RadarRelay beta launched on September 1st, 2017 on Ethereum's Kovan Testnet.
 + please read the [RadarRelay beta launch announcement](https://medium.com/@RadarRelay/signal-power-achieved-94470b18156f)
 + this beta is purely for testing purposes using Kovan Testnet tokens
 + the Testnet beta will allow users to experiment with RadarRelay and the devs to fix bugs
-+ get Testnet tokens for trading at the [Øx OTC site][ox-otc]
 + the RadarRelay beta will launch on Ethereum Mainnet for trading with real money
 + The RadarRelay Mainnet beta release does not yet have a launch date
 
 _Make sure_ you are using the Kovan Testnet in your wallet.  In MetaMask, click on "Mainnet" in the top left-hand corner and use the dropdown to select "Kovan Testnet".
+
+### Acquiring Kovan Testnet Tokens
+
+To try out RadarRelay in the beta, you can get Ethereum Kovan Testnet tokens at the [Øx OTC site][ox-otc].
+
+If the ETH "request" button doesn't seem to be working, there are [other ways to get Kovan Testnet ETH](https://github.com/kovan-testnet/faucet).  If you're a Linux or OSX user and you already have a GitHub account, this method will only take a second:
+
+1. you will need to sign up for a GitHub account to use this method.
+2. go here and create a gist: https://gist.github.com/
+3. leave everything blank except put your Ethereum wallet address as the text of the gist
+4. click 'create public gist'
+5. copy the URL of your resulting gist
+6. now, open up a terminal and run this: `curl http://github-faucet.kovan.network/url --data "address=THE_URL_OF_YOUR_GIST"`
+7. Your 1 ETH will be on its way! You can get another 1 ETH in 24 hours.
+
+Windows users will have to [install `curl`](https://curl.haxx.se/download.html) to use this method.
 
 ### Fees for the Beta
 
