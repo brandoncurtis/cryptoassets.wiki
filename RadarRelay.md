@@ -26,8 +26,8 @@ The fee rates described below are for the BETA and may be changed for the offici
 + All users pay a gas cost to activate or deactivate a token for trading
 
 **Order Creator fees**
-+ creating an order: **no fee** to create an order
-+ order expires at the time sent during order creation: **no fee*
++ creating an order: **no fee**
++ order expires at the time sent during order creation: **no fee**
 + order is filled: Maker fee, 0.45% paid in ZRX to RadarRelay
 + cancel an order early: gas cost
 
