@@ -54,7 +54,7 @@ The Øx protocol is primarily powered by two Ethereum smart contracts.  On the K
 
 When you use RadarRelay, your address will also transact with the token smart contract for each token that you trade.  A token's Kovan Testnet contract address is **different** from its Mainnet contract address.
 
-On the Kovan Testnet, the token addresses (from the [EtherScan Kovan token search][es-kovan-tokens] are:
+On the Kovan Testnet, the token addresses (from the [EtherScan Kovan token search][es-kovan-tokens]) are:
 
 + *Wrapped Eth WETH* [`0x05d090b51c40b020eab3bfcb6a2dff130df22e9c`][add-weth]
 + *MakerDAO MKR* [`0x1dad4783cf3fe3085c1426157ab175a6119a04ba`][add-mkr]
