@@ -78,6 +78,10 @@ This mirrors the tooltip on the [Øx OTC site][ox-otc]:
 
 ### Reversing Accidental Mainnet Transactions
 
+
+> The ETH-WETH wrap-unwrap button in RadarRelay has been disabled for Mainnet as of 2017-09-02, so it's not possible to make this mistake now!
+{:.warning}
+
 The RadarRelay beta is initially only available on the Kovan testnet.  If you try to use RadarRelay with Ethereum Mainnet, it will let you know that this is invalid.
 
 However, the interface _will_ allow you to wrap your Mainnet Ethereum tokens into Wrapped ETH (WETH) ([read more about WETH](https://weth.io)).  Unfortunately the RadarRelay interface won't show you your Mainnet WETH balance, but don't worry - your tokens aren't lost.
