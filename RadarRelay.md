@@ -68,7 +68,7 @@ In Metamask, you'll need to add these tokens using the "Add Token" button to get
 
 Activating a token for trading requires a transaction on the Ethereum blockchain.
 
-What's actually going on in this transaction?
+What's actually going on in this transaction?  RadarRelay published [a page to describe the "token allowances" process in detail](http://tokenallowance.io).
 
 From the [MakerDAO OasisDEX documentation][makerdao-docs]:
 > For the (MakerOTC) Dapp to be able to access your token funds for buying and/or selling, you need to first *grant it access to withdraw from your personal account by setting the allowance*. This will specify the maximum that can be withdrawn, and will be reduced with each withdrawal. You can always update the allowance or disable it completely by setting it to 0. This might seem confusing initially, but *this token access pattern is common practice for all EIP-20 tokens*.
