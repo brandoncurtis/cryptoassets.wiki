@@ -12,8 +12,8 @@ RadarRelay will allow users to trade ERC-20 tokens (Ethereum network tokens like
 The RadarRelay beta launched on September 1st, 2017 on Ethereum's Kovan Testnet.
 + please read the [RadarRelay beta launch announcement](https://medium.com/@RadarRelay/signal-power-achieved-94470b18156f)
 + this beta is purely for testing purposes using Kovan Testnet tokens
-+ the Kovan Testnet beta will allow users to experiment with RadarRelay and the devs to fix bugs
-+ get Kovan Testnet tokens for trading at the [Øx OTC site][ox-otc]
++ the Testnet beta will allow users to experiment with RadarRelay and the devs to fix bugs
++ get Testnet tokens for trading at the [Øx OTC site][ox-otc]
 + the RadarRelay beta will launch on Ethereum Mainnet for trading with real money
 + The RadarRelay Mainnet beta release does not yet have a launch date
 
@@ -23,18 +23,22 @@ _Make sure_ you are using the Kovan Testnet in your wallet.  In MetaMask, click 
 
 The fee rates described below are for the BETA and may be changed for the official launch.  Slightly higher fees for a beta make sense, because it can help keep the exchange volume to reasonable levels for testing purposes.
 
-1) user pays a gas cost to activate or deactivate a token for trading
-2) order creator pays **no fee** to create an order
-3) order creator pays the Maker fee (0.45%) when the transaction goes through (paid in ZRX to RadarRelay)
-4) order creator pays **no fee** if the order expires at the time sent during order creation
-5) order creator pays a gas cost if they cancel an order early
-6) order filler pays the Taker fee (0.70%) when the transaction goes through (paid in ZRX to RadarRelay)
-7) order filler pays a gas cost to fill the order
++ All users pay a gas cost to activate or deactivate a token for trading
+
+**Order Creator fees**
++ creating an order: **no fee** to create an order
++ order expires at the time sent during order creation: **no fee*
++ order is filled: Maker fee, 0.45% paid in ZRX to RadarRelay
++ cancel an order early: gas cost
+
+**Order Filler fees**
++ order is filled: Taker fee, 0.70% paid in ZRX to RadarRelay
++ order is filled: gas cost
 
 Your wallet address will execute a transaction on the Ethereum blockchain, and you will use up a bit of Ether to pay gas costs, in the following instances:
-1) user activates or deactivates a token for trading (calls function `approve()` for the token's contract)
-2) order creator cancels an order early (calls function `cancelOrder()` of the Øx exchange contract)
-3) order filler fills the order (calls function `fillOrder()` for the Øx exchange contract)
++ user activates or deactivates a token for trading (calls function `approve()` for the token's contract)
++ order creator cancels an order early (calls function `cancelOrder()` of the Øx exchange contract)
++ order filler fills the order (calls function `fillOrder()` for the Øx exchange contract)
 
 If you're using Metamask, it will set the gas price you're willing to pay to a default of ~22 gwei. If you're willing to wait a little longer for your transactions to go through, try reducing the gas price to 4 gwei and save yourself some ether.
 
