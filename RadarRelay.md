@@ -23,17 +23,22 @@ _Make sure_ you are using the Kovan Testnet in your wallet.  In MetaMask, click 
 
 The fee rates described below are for the BETA and may be changed for the official launch.  Slightly higher fees for a beta make sense, because it can help keep the exchange volume to reasonable levels for testing purposes.
 
-1) creating an order is free
-2) order creator pays the Maker fee (0.45%) in ZRX when the transaction goes through (paid to RadarRelay)
-3) order creator pays no fee if the order expires at the time sent during order creation
-4) order creator pays the gas cost of calling the cancelOrder() function if they cancel early
-5) filling an order pays the Taker fee (0.70%) in ZRX when the transaction goes through (paid to RadarRelay)
+1) user pays a gas cost to activate or deactivate a token for trading
+2) order creator pays **no fee** to create an order
+3) order creator pays the Maker fee (0.45%) when the transaction goes through (paid in ZRX to RadarRelay)
+4) order creator pays **no fee** if the order expires at the time sent during order creation
+5) order creator pays a gas cost if they cancel an order early
+6) order filler pays the Taker fee (0.70%) when the transaction goes through (paid in ZRX to RadarRelay)
+7) order filler pays a gas cost to fill the order
 
 Your wallet address will execute a transaction on the Ethereum blockchain, and you will use up a bit of Ether to pay gas costs, in the following instances:
-1) user activates or deactivates a token for trading
-2) order creator cancels an order early (calls function `cancelOrder()`)
+1) user activates or deactivates a token for trading (calls function `approve()` for the token's contract)
+2) order creator cancels an order early (calls function `cancelOrder()` of the Øx exchange contract)
+3) order filler fills the order (calls function `fillOrder()` for the Øx exchange contract)
 
 If you're using Metamask, it will set the gas price you're willing to pay to a default of ~22 gwei. If you're willing to wait a little longer for your transactions to go through, try reducing the gas price to 4 gwei and save yourself some ether.
+
+The Maker and Taker fees are paid to RadarRelay in ZRX tokens. For now, you need to buy some ZRX tokens and put them in your wallet so that you can pay this fee.  In the future, you will have the option of allowing the relay to acquire the ZRX tokens for you so that you don't have to buy and hold them yourself.
 
 ### Technical Details
 
