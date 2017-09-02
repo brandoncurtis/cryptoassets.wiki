@@ -2,7 +2,7 @@
 
 ## Welcome to the cryptoassets wiki!
 
-Organizing information to help you navigate this Brave New World.
+Organizing information to help you navigate the brave new world of cryptocurrencies and tokenized cryptoassets.
 
 ----
 
