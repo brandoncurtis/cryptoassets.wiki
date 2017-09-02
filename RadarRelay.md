@@ -47,8 +47,8 @@ The Maker and Taker fees are paid to RadarRelay in ZRX tokens. For now, you need
 ### Technical Details
 
 The Øx protocol is primarily powered by two Ethereum smart contracts.  On the Kovan Testnet, these are:
-+ Øx exchange: [0x90Fe2Af704B34E0224bF2299C838E04d4Dcf1364][add-exchange]
-+ ZRX token:   [0x6Ff6C0Ff1d68b964901F986d4C9FA3ac68346570][add-zrx]
++ Øx exchange: [`0x90Fe2Af704B34E0224bF2299C838E04d4Dcf1364`][add-exchange]
++ ZRX token:   [`0x6Ff6C0Ff1d68b964901F986d4C9FA3ac68346570`][add-zrx]
 
 ### Enabling Tokens for Trading
 
@@ -56,13 +56,13 @@ When you use RadarRelay, your address will also transact with the token smart co
 
 On the Kovan Testnet, the token addresses (from the [EtherScan Kovan token search][es-kovan-tokens] are:
 
-+ *Wrapped Eth WETH* [0x05d090b51c40b020eab3bfcb6a2dff130df22e9c][add-weth]
-+ *MakerDAO MKR* [0x1dad4783cf3fe3085c1426157ab175a6119a04ba][add-mkr]
-+ *Øx Project ZRX* [0x6ff6c0ff1d68b964901f986d4c9fa3ac68346570][add-zrx]
-+ *Augur REP* [0xb18845c260f680d5b9d84649638813e342e4f8c9][add-rep]
-+ *DigixDAO DGD* [0xeee3870657e4716670f185df08652dd848fe8f7e][add-dgd]
-+ *Melon MLN* [0x323b5d4c32345ced77393b3530b1eed0f346429d][add-mln]
-+ *Golem GNT* [0xef7fff64389b814a946f3e92105513705ca6b990][add-gnt]
++ *Wrapped Eth WETH* [`0x05d090b51c40b020eab3bfcb6a2dff130df22e9c`][add-weth]
++ *MakerDAO MKR* [`0x1dad4783cf3fe3085c1426157ab175a6119a04ba`][add-mkr]
++ *Øx Project ZRX* [`0x6ff6c0ff1d68b964901f986d4c9fa3ac68346570`][add-zrx]
++ *Augur REP* [`0xb18845c260f680d5b9d84649638813e342e4f8c9`][add-rep]
++ *DigixDAO DGD* [`0xeee3870657e4716670f185df08652dd848fe8f7e`][add-dgd]
++ *Melon MLN* [`0x323b5d4c32345ced77393b3530b1eed0f346429d`][add-mln]
++ *Golem GNT* [`0xef7fff64389b814a946f3e92105513705ca6b990`][add-gnt]
 
 In Metamask, you'll need to add these tokens using the "Add Token" button to get them to show up in the Metamask interface.
 
