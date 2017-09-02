@@ -1,4 +1,4 @@
-To contribute to this wiki, please register a [GitHub account](/).
+This is a wiki, so anyone can contribute! Please register a [GitHub account](/).
 
 Contents are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. By contributing to this wiki, you agree to make your work available under the terms of this license.
 
