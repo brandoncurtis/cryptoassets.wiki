@@ -1,4 +1,4 @@
 + [Wiki Home](./home)
 + [Øx Protocol](./0x)
-  + [RadarRelay](./radarrelay)
+  + [RadarRelay Exchange](./radarrelay)
 + [Decred](./decred)
