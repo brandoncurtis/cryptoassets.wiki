@@ -115,7 +115,8 @@ If you inspect your address in etherscan.io, your ETH-WETH wrapping transactions
 + paste it into MEW under `ABI / JSON Interface`
 + click "Access" on MEW
 + select the `withdraw` function from the "Select A Function" dropdown
-+ enter the amount of WETH that you would like to convert back to ETH, **in Wei** - [convert Ether to Wei](https://etherconverter.online/)
++ enter the amount of WETH that you would like to convert back to ETH, **in Wei**
+  + "Wei" is the smallest unit of Ether - [convert Ether to Wei](https://etherconverter.online/)
 + select the wallet that contains your WETH
 + generate the transaction, then broadcast it to the network
 
