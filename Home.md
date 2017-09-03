@@ -9,5 +9,5 @@ Organizing information to help you navigate the brave new world of cryptocurrenc
 ### Asset Directory
 
 + [`0x` Protocol](./0x)
-  + [RadarRelay Exchange](./0x/radarrelay)
+  + [RadarRelay Exchange](./radarrelay)
 + [Decred](./decred)
