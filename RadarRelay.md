@@ -107,7 +107,7 @@ If you inspect your address in etherscan.io, your ETH-WETH wrapping transactions
 
 ~Even though RadarRelay will not display your Mainnet WETH tokens, you can use the RadarRelay interface to unwrap your WETH back into ETH.  In RadarRelay, go to your wallet, under your tokens click 'Unwrap', and type in the amount of WETH you are holding that you'd like to recover back to ETH.  Approve the transaction in your wallet app, and you should get your ETH back shortly!~
 
-**UPDATED:** it used to be possible to use RadarRelay to unwrap WETH into ETH on Mainnet, but this no longer works.  You can unwrap Mainnet WETH to ETH using MyEtherWallet (MEW), which is compatible with MetaMask and many other wallet interfaces:
+**UPDATED:** it used to be possible to use RadarRelay to unwrap WETH into ETH on Mainnet, but this no longer works.  If you'd prefer to wait until RadarRelay launches on Mainnet, that is probably your easiest option.  If you don't want to wait, you can unwrap Mainnet WETH to ETH using MyEtherWallet (MEW), which is compatible with MetaMask and many other wallet interfaces:
 
 + go to <https://www.myetherwallet.com/#contracts>
 + plug in the address of the WETH smart contract, [`0x2956356cd2a2bf3202f771f50d3d14a367b48070`][add-mainnet-weth]
