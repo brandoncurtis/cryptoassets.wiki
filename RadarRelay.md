@@ -69,7 +69,7 @@ The Øx protocol is primarily powered by two Ethereum smart contracts.  On the K
 
 When you use RadarRelay, your address will also transact with the token smart contract for each token that you trade.  A token's Kovan Testnet contract address is **different** from its Mainnet contract address.
 
-On the Kovan Testnet, the token addresses (from the [EtherScan Kovan token search][es-kovan-tokens]) are:
+On the Kovan Testnet, the token addresses (from the [Etherscan Kovan token search][es-kovan-tokens]) are:
 
 + *Wrapped Eth WETH* [`0x05d090b51c40b020eab3bfcb6a2dff130df22e9c`][add-weth]
 + *MakerDAO MKR* [`0x1dad4783cf3fe3085c1426157ab175a6119a04ba`][add-mkr]
@@ -94,8 +94,9 @@ This mirrors the tooltip on the [Øx OTC site][ox-otc]:
 ### Reversing Accidental Mainnet Transactions
 
 ```text
-As of 2017-09-02 the ETH-WETH wrap-unwrap button in RadarRelay has been disabled for Mainnet
-so it's not possible to make this mistake now!
+As of 2017-09-02 the ETH-WETH wrap-unwrap buttons in RadarRelay have been disabled for Mainnet
+so it's not possible to make this mistake now!  It's also not possible to use RadarRelay
+to unwrap accidentally-wrapped WETH, but never fear, your (W)ETH is safe.
 ```
 
 The RadarRelay beta is initially only available on the Kovan testnet.  If you try to use RadarRelay with Ethereum Mainnet, it will let you know that this is invalid.
@@ -104,10 +105,19 @@ However, the interface _will_ allow you to wrap your Mainnet Ethereum tokens int
 
 If you inspect your address in etherscan.io, your ETH-WETH wrapping transactions interact with the WETH wrapping contract ([`0x2956356cd2a2bf3202f771f50d3d14a367b48070`][add-mainnet-weth] on Mainnet).  If you're using MetaMask, try adding `0x2956356cd2a2bf3202f771f50d3d14a367b48070` with the "add token" button; click on the "Sent" tab, then switch back to "Tokens" and see if your WETH appears.
 
-Even though RadarRelay will not display your Mainnet WETH tokens, you can use the RadarRelay interface to unwrap your WETH back into ETH.  In RadarRelay, go to your wallet, under your tokens click 'Unwrap', and type in the amount of WETH you are holding that you'd like to recover back to ETH.  Approve the transaction in your wallet app, and you should get your ETH back shortly!
+~Even though RadarRelay will not display your Mainnet WETH tokens, you can use the RadarRelay interface to unwrap your WETH back into ETH.  In RadarRelay, go to your wallet, under your tokens click 'Unwrap', and type in the amount of WETH you are holding that you'd like to recover back to ETH.  Approve the transaction in your wallet app, and you should get your ETH back shortly!~
 
+**UPDATED:** it used to be possible to use RadarRelay to unwrap WETH into ETH on Mainnet, but this no longer works.  You can unwrap this way using MyEtherWallet (MEW), which is compatible with MetaMask and many other wallet interfaces:
 
-
++ go to <https://www.myetherwallet.com/#contracts>
++ plug in the address of the WETH smart contract, [`0x2956356cd2a2bf3202f771f50d3d14a367b48070`][add-mainnet-weth]
++ copy the confirmed contract ABI of `EtherToken.sol` from [Etherscan](https://etherscan.io/address/0x2956356cd2a2bf3202f771f50d3d14a367b48070#code)
++ paste it into MEW under `ABI / JSON Interface`
++ click "Access" on MEW
++ select the `withdraw` function from the "Select A Function" dropdown
++ enter the amount of WETH that you would like to convert back to ETH, **in Wei** - [convert Ether to Wei](https://etherconverter.online/)
++ select the wallet that contains your WETH
++ generate the transaction, then broadcast it to the network
 
 
 [es-kovan-tokens]: https://kovan.etherscan.io/token-search
